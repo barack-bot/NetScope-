@@ -58,6 +58,7 @@ python3 netscope.py --help
 ## Usage
 
 ### Basic analysis (color terminal output)
+the capture.pcap is a wireshark file you must save after a network capture(run a wireshark network scan to get the file)
 ```bash
 python3 netscope.py capture.pcap
 ```
